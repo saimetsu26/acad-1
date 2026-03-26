@@ -1,0 +1,45 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #fafafa;
+  margin: 0;
+}
+
+.container {
+  max-width: 500px;
+  margin: auto;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+}
+
+.auth-card, .upload-card {
+  background: white;
+  border: 1px solid #ddd;
+  padding: 15px;
+  margin: 10px 0;
+}
+
+input, button {
+  width: 100%;
+  margin: 5px 0;
+  padding: 10px;
+}
+
+button {
+  background: #0095f6;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.post {
+  background: white;
+  border: 1px solid #ddd;
+  margin-top: 15px;
+}
+
+.post img {
+  width: 100%;
+}

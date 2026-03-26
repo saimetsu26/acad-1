@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Academic 1 Code Center</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Supabase JS -->
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js"></script>
+</head>
+<body>
+
+<div class="container">
+
+  <h1>Academic 1 Code Center</h1>
+
+  <!-- LOGIN / SIGNUP -->
+  <div class="auth-card">
+    <input id="email" type="email" placeholder="Email">
+    <input id="password" type="password" placeholder="Password">
+    <button onclick="signup()">Sign Up</button>
+    <button onclick="login()">Login</button>
+  </div>
+
+  <!-- UPLOAD -->
+  <div class="upload-card">
+    <input type="file" id="file">
+    <input id="caption" placeholder="Write a caption...">
+    <button onclick="uploadPost()">Post</button>
+  </div>
+
+  <!-- FEED -->
+  <div id="feed"></div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
